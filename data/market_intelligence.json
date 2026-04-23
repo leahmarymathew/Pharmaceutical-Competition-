@@ -1,0 +1,70 @@
+[
+  {
+    "document_id": "COMP001",
+    "company": "PharmaCorp Global",
+    "therapeutic_area": "Oncology",
+    "market_share": 0.22,
+    "products": ["OncoTreat-X", "CancerShield-V"],
+    "r_and_d_spending_millions": 2500,
+    "pipeline_stages": {"Phase I": 5, "Phase II": 8, "Phase III": 4},
+    "market_presence": "Global",
+    "innovation_score": 0.88,
+    "strategic_focus": "Next-generation immunotherapies and targeted therapies",
+    "recent_launches": ["OncoTreat-X3 (2023)", "CancerShield-V2 (2024)"]
+  },
+  {
+    "document_id": "COMP002",
+    "company": "BioMed Innovations",
+    "therapeutic_area": "Cardiovascular",
+    "market_share": 0.18,
+    "products": ["CardioFlow-Pro", "HeartGuard-Plus"],
+    "r_and_d_spending_millions": 1800,
+    "pipeline_stages": {"Phase I": 3, "Phase II": 5, "Phase III": 2},
+    "market_presence": "North America, Europe",
+    "innovation_score": 0.75,
+    "strategic_focus": "Heart failure and arrhythmia management",
+    "recent_launches": ["CardioFlow-Pro (2024)"]
+  },
+  {
+    "document_id": "MARKET001",
+    "market_segment": "Oncology",
+    "total_market_size_billions": 250,
+    "growth_rate": 0.18,
+    "market_saturation": 0.72,
+    "key_trends": [
+      "AI-driven drug discovery",
+      "Personalized medicine and biomarkers",
+      "Combination therapies",
+      "CAR-T cell therapies",
+      "Immunotherapy expansion"
+    ],
+    "regulatory_environment": "FDA breakthrough designation available",
+    "unmet_medical_needs": "Treatment-resistant cancers, rare cancers",
+    "price_pressure": "High due to competition",
+    "innovation_drivers": "Genomic research, precision medicine"
+  },
+  {
+    "document_id": "REG001",
+    "regulatory_body": "FDA (USA)",
+    "approval_pathway": "NDA (New Drug Application)",
+    "typical_timeline_months": 12,
+    "clinical_trial_phases": {
+      "Phase I": "20-100 subjects, safety/dosage",
+      "Phase II": "100-500 subjects, efficacy/side effects",
+      "Phase III": "1000-5000 subjects, efficacy/monitoring",
+      "Phase IV": "Post-marketing surveillance"
+    },
+    "recent_guidance": "Real-world data can support post-approval studies",
+    "trending_requirements": "Diversity in clinical trials, biomarker-driven approaches"
+  },
+  {
+    "document_id": "PATENT001",
+    "company": "PharmaCorp Global",
+    "patent_id": "US10123456",
+    "therapeutic_area": "Oncology",
+    "expiration_date": "2032",
+    "litigation_risk": 0.15,
+    "related_patents": ["US10123457", "US10123458"],
+    "blocking_positions": ["OncoTreat-X composition of matter", "CancerShield-V dosing method"]
+  }
+]

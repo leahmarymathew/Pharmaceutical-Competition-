@@ -1,0 +1,11 @@
+drug_name,therapeutic_area,clinical_stage,market_size_millions,competitors,growth_rate,approval_difficulty,innovation_score,price_point_usd,target_population_millions,patent_life_years
+Oncology-A1,Oncology,Phase III,12000,15,0.18,0.85,0.9,25000,2.5,12
+Cardio-B2,Cardiovascular,Phase II,8500,22,0.12,0.75,0.75,15000,8.2,10
+Neuro-C3,Neurology,Phase I,5000,8,0.25,0.9,0.85,18000,1.2,14
+Immuno-D4,Immunology,Phase III,10000,12,0.22,0.8,0.88,20000,3.1,11
+Diabetes-E5,Endocrinology,Market,15000,35,0.08,0.6,0.65,12000,25.0,5
+Respiratory-F6,Respiratory,Phase II,7000,18,0.15,0.7,0.78,8000,4.5,9
+GI-G7,Gastroenterology,Phase III,4500,10,0.11,0.65,0.72,6000,2.1,8
+Infectious-H8,Infectious Disease,Phase II,3500,6,0.35,0.8,0.82,9000,0.8,13
+Dermatology-I9,Dermatology,Market,2000,25,0.09,0.5,0.60,2500,12.0,6
+Ophthalmology-J10,Ophthalmology,Phase I,1500,5,0.20,0.7,0.75,5000,1.5,12
